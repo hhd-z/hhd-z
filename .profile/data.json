@@ -1,5 +1,5 @@
 {
- "key": "add2dc42",
+ "key": "f1149a82",
  "stars": 1,
  "contributions": 94,
  "repos": 6,
@@ -89,9 +89,13 @@
    {
     "c": 0,
     "day": 20,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 21,
     "today": true
    },
-   null,
    null,
    null,
    null,
@@ -100,7 +104,7 @@
   ]
  ],
  "streak": {
-  "current": 1,
+  "current": 0,
   "longest": 5
  },
  "pins": [],
