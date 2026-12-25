@@ -1,13 +1,13 @@
 {
- "key": "e4f5d2d6",
+ "key": "3f220c76",
  "stars": 2,
- "contributions": 106,
- "repos": 7,
+ "contributions": 109,
+ "repos": 8,
  "followers": 2,
  "languages": [
   [
    "HTML",
-   262565
+   314281
   ]
  ],
  "days": [
@@ -112,7 +112,7 @@
     "today": false
    },
    {
-    "c": 0,
+    "c": 3,
     "day": 25,
     "today": true
    },
@@ -120,7 +120,7 @@
   ]
  ],
  "streak": {
-  "current": 1,
+  "current": 2,
   "longest": 5
  },
  "pins": [],
@@ -140,6 +140,15 @@
    "text": "Đây là 1 công cụ giúp tạo QR code 1 cách đơn giản - không ads - mã nguồn mở",
    "fork": false,
    "stars": 1,
+   "language": "HTML",
+   "topics": []
+  },
+  {
+   "name": "2D",
+   "url": "https://github.com/hhd-z/2D",
+   "text": "",
+   "fork": false,
+   "stars": 0,
    "language": "HTML",
    "topics": []
   },
