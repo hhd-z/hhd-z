@@ -1,5 +1,5 @@
 {
- "key": "a54a0853",
+ "key": "e22bead4",
  "stars": 2,
  "contributions": 113,
  "repos": 9,
@@ -108,9 +108,13 @@
    {
     "c": 3,
     "day": 30,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 31,
     "today": true
    },
-   null,
    null,
    null
   ]
